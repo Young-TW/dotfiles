@@ -1,3 +1,6 @@
 *.bak
 *.orig
 *.swp
+
+# OpenCode credentials stay in local, private files.
+home/.config/opencode/secrets/
